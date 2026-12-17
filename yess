@@ -1,0 +1,9 @@
+1. binary to decimals conversion ->
+     sum the product of digit and 2*digit_place
+     example-
+     1011 == (1*1 + 1*2 + 0*4 + 1* 8)= 11
+2. code for python for binary to decimal
+     print(int(n,2))
+3.pythons built in min function more efficient than linear search for finding min of an array
+4. array.sort() is O(nlogn)
+5. single pass method is O(n) and thus better for finding second minimum and first element in array
